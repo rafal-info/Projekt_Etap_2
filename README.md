@@ -31,3 +31,4 @@ python main.py
 
 ## Dokumentacja
 - [wizualicaja](docs/szkic_gui.png)
+- [diagram klas](docs/diagram_klas.md)
