@@ -30,4 +30,4 @@ python main.py
 ```
 
 ## Dokumentacja
-- [diagram klas](docs/diagram_klas.md)
+- [wizualicaja](docs/szkic_gui.png)
