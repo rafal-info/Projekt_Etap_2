@@ -1,5 +1,4 @@
-# Projekt_2
-Wybór i opis procesu, utworzenie repozytorium, wstępny diagram klas, szkic interfejsu.
+# Projekt_Etap_2
 # Mieszalnik napoju malinowego
 
 Aplikacja w języku Python (PyQt5) symulująca oraz wizualizująca proces przygotowania napoju malinowego w mieszalniku przemysłowym.
