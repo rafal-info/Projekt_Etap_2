@@ -30,5 +30,5 @@ python main.py
 ```
 
 ## Dokumentacja
-- [wizualicaja](docs/szkic_gui.png)
+- [wizualicaja](docs/szkic_gui_final.png)
 - [diagram klas](docs/diagram_klas.md)
