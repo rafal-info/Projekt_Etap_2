@@ -1,7 +1,7 @@
 
 from PyQt5 . QtCore import Qt, QPointF
 from PyQt5 . QtGui import  QColor , QPen , QPainterPath
-class WidokRur:
+class WidokRury:
     def __init__(self, rura, punkty , grubosc =12 , kolor = Qt . gray, kolor_cieczy = QColor(0, 180, 255)):
         self.rura=rura
         self.punkty = [QPointF(float(p[0]), float(p[1])) for p in punkty]
