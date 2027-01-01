@@ -9,7 +9,8 @@ class WidokPompy(ElementGraficzny):
     def draw(self, painter):
         tryb_pompy = self.pompa.wlaczona
         painter.setBrush(QColor(255,0,0,200))
-        if tryb_pompy == True:
+        #uprosiclem if, usunalem true
+        if tryb_pompy:
             painter.setBrush(QColor(0,255,0,200))
         pen = QPen(Qt.white, 4)
         painter.setPen(pen)

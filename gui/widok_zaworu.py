@@ -9,7 +9,7 @@ class WidokZaworu(ElementGraficzny):
     def draw(self, painter):
         tryb_zaworu=self.zawor.otwarty
         painter.setBrush(Qt.red)
-        if tryb_zaworu == True:
+        if tryb_zaworu:
             painter.setBrush(Qt.green)
         pen = QPen(Qt.white, 3)
         painter.setPen(pen)
